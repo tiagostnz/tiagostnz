@@ -1,0 +1,28 @@
+{
+  "login": "tiagostnz",
+  "name": "TIAGO",
+  "pt": {
+    "headerLine1": "dev front-end · estagiário na Lerian",
+    "headerLine2": "ADS @ FIAP · Brasil",
+    "about": [
+      "dev estagiário front-end na Lerian",
+      "tech lead do Portal de Locais Acessíveis na FIAP",
+      "desenhando sprites em pixel art pro meu jogo",
+      "clone do Instagram com Next.js, Postgres e next-auth",
+      "começou Análise e Desenvolvimento de Sistemas na FIAP",
+      "init: tiago borges, dev front-end, Brasil"
+    ]
+  },
+  "en": {
+    "headerLine1": "front-end developer · intern at Lerian",
+    "headerLine2": "Systems Analysis @ FIAP · Brazil",
+    "about": [
+      "front-end developer intern at Lerian",
+      "tech lead of an accessibility places portal at FIAP",
+      "drawing pixel art sprites for my game",
+      "Instagram clone with Next.js, Postgres and next-auth",
+      "started Systems Analysis and Development at FIAP",
+      "init: tiago borges, front-end dev, Brazil"
+    ]
+  }
+}
