@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="342" viewBox="0 0 900 342" role="img">
+<title>projetos</title>
+<style>
+.p{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.8,.3,1.4) forwards}
+.f{opacity:0;animation:fade .6s ease-out forwards}
+.g{opacity:0;transform-box:fill-box;transform-origin:bottom;animation:grow .45s ease-out forwards}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+</style>
+<rect x=".75" y=".75" width="898.5" height="340.5" rx="14" fill="#0D0912" stroke="#6D28D9" stroke-opacity=".35" stroke-width="1.5"/>
+<rect class="f" x="28" y="33" width="11" height="11" rx="2" fill="#8B5CF6"/>
+<text class="f" x="46" y="44" font-size="15" font-weight="700" fill="#F5F3FF">projetos</text>
+<text class="f" x="132" y="44" font-size="13" fill="#7C7A85" style="animation-delay:0.15s">gh repo list --pinned</text>
+<rect class="f" x="28" y="66" width="414" height="118" rx="10" fill="#120C1A" stroke="#6D28D9" stroke-opacity=".4" style="animation-delay:0.20s"/>
+<text class="f" x="46" y="96" font-size="15" font-weight="700" fill="#C4B5FD" style="animation-delay:0.25s">Captura</text>
+<text class="f" x="46" y="122" font-size="12" fill="#7C7A85" style="animation-delay:0.30s">sem descrição</text>
+<rect class="f" x="46" y="157" width="9" height="9" rx="2" fill="#8B5CF6" style="animation-delay:0.35s"/>
+<text class="f" x="62" y="166" font-size="12" fill="#F5F3FF" style="animation-delay:0.35s">TypeScript</text>
+<text class="f" x="154" y="166" font-size="12" fill="#7C7A85" style="animation-delay:0.35s">★ 1</text>
+<rect class="f" x="458" y="66" width="414" height="118" rx="10" fill="#120C1A" stroke="#6D28D9" stroke-opacity=".4" style="animation-delay:0.35s"/>
+<text class="f" x="476" y="96" font-size="15" font-weight="700" fill="#C4B5FD" style="animation-delay:0.40s">kova</text>
+<text class="f" x="476" y="122" font-size="12" fill="#7C7A85" style="animation-delay:0.45s">App de finanças pessoais para quem está começando a</text>
+<text class="f" x="476" y="140" font-size="12" fill="#7C7A85" style="animation-delay:0.45s">ganhar dinheiro. Ledger de partidas dobradas em Go …</text>
+<rect class="f" x="476" y="157" width="9" height="9" rx="2" fill="#8B5CF6" style="animation-delay:0.50s"/>
+<text class="f" x="492" y="166" font-size="12" fill="#F5F3FF" style="animation-delay:0.50s">Go</text>
+<text class="f" x="526.4" y="166" font-size="12" fill="#7C7A85" style="animation-delay:0.50s">★ 0</text>
+<rect class="f" x="28" y="200" width="414" height="118" rx="10" fill="#120C1A" stroke="#6D28D9" stroke-opacity=".4" style="animation-delay:0.50s"/>
+<text class="f" x="46" y="230" font-size="15" font-weight="700" fill="#C4B5FD" style="animation-delay:0.55s">vem-ai-front</text>
+<text class="f" x="46" y="256" font-size="12" fill="#7C7A85" style="animation-delay:0.60s">sem descrição</text>
+<rect class="f" x="46" y="291" width="9" height="9" rx="2" fill="#8B5CF6" style="animation-delay:0.65s"/>
+<text class="f" x="62" y="300" font-size="12" fill="#F5F3FF" style="animation-delay:0.65s">TypeScript</text>
+<text class="f" x="154" y="300" font-size="12" fill="#7C7A85" style="animation-delay:0.65s">★ 0</text>
+<rect class="f" x="458" y="200" width="414" height="118" rx="10" fill="#120C1A" stroke="#6D28D9" stroke-opacity=".4" style="animation-delay:0.65s"/>
+<text class="f" x="476" y="230" font-size="15" font-weight="700" fill="#C4B5FD" style="animation-delay:0.70s">sistema-escolar</text>
+<text class="f" x="476" y="256" font-size="12" fill="#7C7A85" style="animation-delay:0.75s">sem descrição</text>
+<rect class="f" x="476" y="291" width="9" height="9" rx="2" fill="#8B5CF6" style="animation-delay:0.80s"/>
+<text class="f" x="492" y="300" font-size="12" fill="#F5F3FF" style="animation-delay:0.80s">TypeScript</text>
+<text class="f" x="584" y="300" font-size="12" fill="#7C7A85" style="animation-delay:0.80s">★ 0</text>
+</svg>

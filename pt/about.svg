@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" role="img">
+<title>sobre</title>
+<style>
+.p{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.8,.3,1.4) forwards}
+.f{opacity:0;animation:fade .6s ease-out forwards}
+.g{opacity:0;transform-box:fill-box;transform-origin:bottom;animation:grow .45s ease-out forwards}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+</style>
+<rect x=".75" y=".75" width="898.5" height="270.5" rx="14" fill="#0D0912" stroke="#6D28D9" stroke-opacity=".35" stroke-width="1.5"/>
+<rect class="f" x="28" y="33" width="11" height="11" rx="2" fill="#8B5CF6"/>
+<text class="f" x="46" y="44" font-size="15" font-weight="700" fill="#F5F3FF">sobre</text>
+<text class="f" x="105" y="44" font-size="13" fill="#7C7A85" style="animation-delay:0.15s">git log --oneline --graph</text>
+<line class="f" x1="40" y1="78" x2="40" y2="238" stroke="#4C1D95" stroke-width="2" style="animation-delay:0.20s"/>
+<rect class="p" x="35" y="73" width="10" height="10" rx="2" fill="#E9E3FF" style="animation-delay:0.30s"/>
+<text class="f" x="62" y="84" font-size="13" style="animation-delay:0.30s"><tspan fill="#A78BFA">8d4ddbf</tspan><tspan dx="10" fill="#E9E3FF" font-weight="700">(HEAD -&gt; main)</tspan><tspan dx="10" fill="#F5F3FF">dev estagiário front-end na Lerian</tspan></text>
+<rect class="p" x="35" y="105" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:0.48s"/>
+<text class="f" x="62" y="116" font-size="13" style="animation-delay:0.48s"><tspan fill="#A78BFA">896e6e1</tspan><tspan dx="10" fill="#F5F3FF">tech lead do Portal de Locais Acessíveis na FIAP</tspan></text>
+<rect class="p" x="35" y="137" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:0.66s"/>
+<text class="f" x="62" y="148" font-size="13" style="animation-delay:0.66s"><tspan fill="#A78BFA">a8282e1</tspan><tspan dx="10" fill="#F5F3FF">desenhando sprites em pixel art pro meu jogo</tspan></text>
+<rect class="p" x="35" y="169" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:0.84s"/>
+<text class="f" x="62" y="180" font-size="13" style="animation-delay:0.84s"><tspan fill="#A78BFA">801eb6d</tspan><tspan dx="10" fill="#F5F3FF">clone do Instagram com Next.js, Postgres e next-auth</tspan></text>
+<rect class="p" x="35" y="201" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:1.02s"/>
+<text class="f" x="62" y="212" font-size="13" style="animation-delay:1.02s"><tspan fill="#A78BFA">fdda5c8</tspan><tspan dx="10" fill="#F5F3FF">começou Análise e Desenvolvimento de Sistemas na FIAP</tspan></text>
+<rect class="p" x="35" y="233" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:1.20s"/>
+<text class="f" x="62" y="244" font-size="13" style="animation-delay:1.20s"><tspan fill="#A78BFA">e3a45ec</tspan><tspan dx="10" fill="#F5F3FF">init: tiago borges, dev front-end, Brasil</tspan></text>
+</svg>
