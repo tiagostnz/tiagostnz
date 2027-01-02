@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" role="img">
+<title>git push</title>
+<style>
+.p{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.8,.3,1.4) forwards}
+.f{opacity:0;animation:fade .6s ease-out forwards}
+.g{opacity:0;transform-box:fill-box;transform-origin:bottom;animation:grow .45s ease-out forwards}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+</style>
+<rect x=".75" y=".75" width="898.5" height="212.5" rx="14" fill="#0D0912" stroke="#6D28D9" stroke-opacity=".35" stroke-width="1.5"/>
+<text class="f" x="28" y="44" font-size="13" style="animation-delay:0.10s"><tspan fill="#8B5CF6" font-weight="700">$</tspan><tspan dx="8" fill="#F5F3FF">git push origin main</tspan></text>
+<text class="f" x="28" y="70" font-size="13" style="animation-delay:0.50s"><tspan fill="#7C7A85">Enumerating objects: 499, done.</tspan></text>
+<text class="f" x="28" y="92" font-size="13" style="animation-delay:0.80s"><tspan fill="#7C7A85">Writing objects: 100% (499/499), done.</tspan></text>
+<rect class="p" x="28" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.00s"/>
+<rect class="p" x="43.5" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.03s"/>
+<rect class="p" x="59" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.06s"/>
+<rect class="p" x="74.5" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.09s"/>
+<rect class="p" x="90" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.12s"/>
+<rect class="p" x="105.5" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.15s"/>
+<rect class="p" x="121" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.18s"/>
+<rect class="p" x="136.5" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.21s"/>
+<rect class="p" x="152" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.24s"/>
+<rect class="p" x="167.5" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.27s"/>
+<rect class="p" x="183" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.30s"/>
+<rect class="p" x="198.5" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.33s"/>
+<rect class="p" x="214" y="108" width="12" height="12" rx="2" fill="#6D28D9" style="animation-delay:1.36s"/>
+<rect class="p" x="229.5" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.39s"/>
+<rect class="p" x="245" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.42s"/>
+<rect class="p" x="260.5" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.45s"/>
+<rect class="p" x="276" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.48s"/>
+<rect class="p" x="291.5" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.51s"/>
+<rect class="p" x="307" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.54s"/>
+<rect class="p" x="322.5" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.57s"/>
+<rect class="p" x="338" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.60s"/>
+<rect class="p" x="353.5" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.63s"/>
+<rect class="p" x="369" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.66s"/>
+<rect class="p" x="384.5" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.69s"/>
+<rect class="p" x="400" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.72s"/>
+<rect class="p" x="415.5" y="108" width="12" height="12" rx="2" fill="#8B5CF6" style="animation-delay:1.75s"/>
+<rect class="p" x="431" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.78s"/>
+<rect class="p" x="446.5" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.81s"/>
+<rect class="p" x="462" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.84s"/>
+<rect class="p" x="477.5" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.87s"/>
+<rect class="p" x="493" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.90s"/>
+<rect class="p" x="508.5" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.93s"/>
+<rect class="p" x="524" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.96s"/>
+<rect class="p" x="539.5" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:1.99s"/>
+<rect class="p" x="555" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:2.02s"/>
+<rect class="p" x="570.5" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:2.05s"/>
+<rect class="p" x="586" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:2.08s"/>
+<rect class="p" x="601.5" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:2.11s"/>
+<rect class="p" x="617" y="108" width="12" height="12" rx="2" fill="#A78BFA" style="animation-delay:2.14s"/>
+<rect class="p" x="632.5" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.17s"/>
+<rect class="p" x="648" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.20s"/>
+<rect class="p" x="663.5" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.23s"/>
+<rect class="p" x="679" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.26s"/>
+<rect class="p" x="694.5" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.29s"/>
+<rect class="p" x="710" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.32s"/>
+<rect class="p" x="725.5" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.35s"/>
+<rect class="p" x="741" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.38s"/>
+<rect class="p" x="756.5" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.41s"/>
+<rect class="p" x="772" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.44s"/>
+<rect class="p" x="787.5" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.47s"/>
+<rect class="p" x="803" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.50s"/>
+<rect class="p" x="818.5" y="108" width="12" height="12" rx="2" fill="#E9E3FF" style="animation-delay:2.53s"/>
+<text class="f" x="28" y="146" font-size="13" style="animation-delay:2.70s"><tspan fill="#7C7A85">To github.com/tiagostnz/tiagostnz.git</tspan></text>
+<text class="f" x="28" y="168" font-size="13" style="animation-delay:2.90s"><tspan fill="#7C7A85">   e1b594d..a1f9eab</tspan><tspan dx="8" fill="#C4B5FD">main -&gt; main</tspan></text>
+<text class="f" x="28" y="194" font-size="13" style="animation-delay:3.20s"><tspan fill="#8B5CF6">✦</tspan><tspan dx="8" fill="#F5F3FF">obrigado pela visita!</tspan></text>
+</svg>
